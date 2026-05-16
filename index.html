@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Política de Privacidade — EVPersonal</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      background: #f9fafb;
+      color: #111827;
+      line-height: 1.7;
+    }
+    header {
+      background: #111827;
+      color: #d4f542;
+      padding: 24px 32px;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    header h1 { font-size: 1.5rem; font-weight: 700; }
+    header span { font-size: 0.9rem; color: #9ca3af; margin-top: 2px; display: block; }
+    main {
+      max-width: 760px;
+      margin: 40px auto;
+      padding: 0 24px 60px;
+    }
+    h2 {
+      font-size: 1.15rem;
+      font-weight: 700;
+      color: #111827;
+      margin: 32px 0 10px;
+      padding-bottom: 6px;
+      border-bottom: 2px solid #d4f542;
+    }
+    p { margin-bottom: 12px; color: #374151; }
+    ul { margin: 8px 0 12px 20px; color: #374151; }
+    ul li { margin-bottom: 6px; }
+    .updated {
+      background: #f3f4f6;
+      border-left: 4px solid #d4f542;
+      padding: 12px 16px;
+      border-radius: 4px;
+      font-size: 0.9rem;
+      color: #6b7280;
+      margin-bottom: 32px;
+    }
+    a { color: #0a7ea4; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    footer {
+      text-align: center;
+      padding: 24px;
+      font-size: 0.85rem;
+      color: #9ca3af;
+      border-top: 1px solid #e5e7eb;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div>
+      <h1>EVPersonal</h1>
+      <span>Política de Privacidade</span>
+    </div>
+  </header>
+
+  <main>
+    <div class="updated">Última atualização: 16 de maio de 2026</div>
+
+    <p>
+      Esta Política de Privacidade descreve como o aplicativo <strong>EVPersonal</strong>
+      coleta, usa e protege as informações dos usuários. Ao utilizar o aplicativo,
+      você concorda com os termos descritos neste documento.
+    </p>
+
+    <h2>1. Informações Coletadas</h2>
+    <p>O EVPersonal coleta apenas as informações necessárias para o funcionamento do aplicativo:</p>
+    <ul>
+      <li><strong>Dados de treino:</strong> séries, repetições, exercícios realizados e calorias estimadas.</li>
+      <li><strong>Dados de perfil:</strong> nome, peso, altura, objetivo e nível de condicionamento físico (inseridos voluntariamente pelo usuário).</li>
+      <li><strong>Dados de progresso:</strong> histórico de treinos, XP acumulado, conquistas desbloqueadas e sequência de treinos.</li>
+      <li><strong>Preferências:</strong> idioma selecionado, configurações de lembretes e modo de exibição.</li>
+    </ul>
+
+    <h2>2. Armazenamento dos Dados</h2>
+    <p>
+      Todos os dados do usuário são armazenados <strong>localmente no dispositivo</strong> utilizando
+      o AsyncStorage do React Native. O EVPersonal <strong>não transmite dados pessoais</strong>
+      para servidores externos, exceto quando o usuário utiliza funcionalidades de IA (EVA Coach),
+      onde o texto da conversa é processado de forma anônima para gerar respostas.
+    </p>
+
+    <h2>3. Uso das Informações</h2>
+    <p>As informações coletadas são utilizadas exclusivamente para:</p>
+    <ul>
+      <li>Personalizar planos de treino e alimentação;</li>
+      <li>Calcular progresso, XP e conquistas desbloqueadas;</li>
+      <li>Exibir histórico de treinos e estatísticas de evolução;</li>
+      <li>Enviar lembretes de treino configurados pelo próprio usuário.</li>
+    </ul>
+
+    <h2>4. Compartilhamento de Dados</h2>
+    <p>
+      O EVPersonal <strong>não vende, aluga ou compartilha</strong> dados pessoais dos usuários
+      com terceiros para fins comerciais. Nenhuma informação identificável é transmitida
+      a serviços de análise ou publicidade.
+    </p>
+
+    <h2>5. Permissões do Dispositivo</h2>
+    <p>O aplicativo pode solicitar as seguintes permissões:</p>
+    <ul>
+      <li><strong>Notificações:</strong> para enviar lembretes de treino configurados pelo usuário.</li>
+      <li><strong>Microfone:</strong> para funcionalidades de reconhecimento de voz (opcional).</li>
+    </ul>
+    <p>Todas as permissões são opcionais e podem ser revogadas nas configurações do dispositivo.</p>
+
+    <h2>6. Segurança</h2>
+    <p>
+      Adotamos medidas técnicas adequadas para proteger os dados armazenados localmente
+      no dispositivo. Como os dados não são transmitidos a servidores externos, o risco
+      de exposição é minimizado.
+    </p>
+
+    <h2>7. Crianças</h2>
+    <p>
+      O EVPersonal é destinado a usuários com <strong>16 anos ou mais</strong>.
+      Não coletamos intencionalmente informações de crianças menores de 13 anos.
+      Se identificarmos tal situação, os dados serão removidos imediatamente.
+    </p>
+
+    <h2>8. Alterações nesta Política</h2>
+    <p>
+      Podemos atualizar esta Política de Privacidade periodicamente. Alterações significativas
+      serão comunicadas dentro do aplicativo. O uso continuado do EVPersonal após as
+      alterações implica na aceitação da nova política.
+    </p>
+
+    <h2>9. Contato</h2>
+    <p>
+      Em caso de dúvidas sobre esta Política de Privacidade, entre em contato pelo e-mail:
+      <a href="mailto:evpersonal.app@gmail.com">evpersonal.app@gmail.com</a>
+    </p>
+  </main>
+
+  <footer>
+    &copy; 2026 EVPersonal. Todos os direitos reservados.
+  </footer>
+</body>
+</html>
